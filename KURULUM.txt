@@ -1,0 +1,47 @@
+# Mutfağım – telefon ana ekranı yemek planlayıcısı
+
+Bu klasör, Mutfağım web uygulamasının ilk çalışan sürümüdür.
+
+## Neler çalışıyor?
+- Ana ekran: haftalık özet ve bugünün menüsü
+- Yemekler: gün seçimi, sağa/sola kaydırma, tarif malzemeleri ve ayrıntılı adımlar
+- Mutfak zaman çizelgesi: yemekleri hangi sırayla hazırlayacağını gösterir
+- Alışveriş listesi: ürünleri işaretleme, ilerleme yüzdesi ve listeyi kopyalama
+- Haftalık menü JSON içe/dışa aktarma
+- Önceki haftaları arşivleme ve geri yükleme
+- Aynı cihazda yerel kayıt
+- PWA çevrimdışı önbelleği
+
+## OPPO telefona ana ekran uygulaması olarak ekleme
+PWA kurulumu için dosyaların HTTPS üzerinden açılması gerekir. ZIP'i doğrudan telefonda açmak uygulamayı ana ekrana kurmaz.
+
+Ücretsiz ve kolay seçenek:
+1. Bilgisayarda GitHub hesabı aç.
+2. Yeni bir public repository oluştur (ör. `mutfagim`).
+3. Bu ZIP'i çıkar ve içindeki dosyaların tamamını repository'nin ana dizinine yükle.
+4. Repository > Settings > Pages bölümüne gir.
+5. Deploy from a branch seç; Branch `main`, folder `/ (root)` seçip Save'e bas.
+6. GitHub'ın verdiği `https://...github.io/mutfagim/` adresini OPPO telefonunda Chrome ile aç.
+7. Chrome menüsü (⋮) > **Uygulamayı yükle** veya **Ana ekrana ekle** seçeneğine dokun.
+8. Mutfağım simgesi ana ekranda görünür.
+
+## Haftalık menü aktarma
+1. ChatGPT'den yeni haftalık menüyü uygulamanın JSON biçiminde iste.
+2. Uygulamada Ana sayfa > Menüyü aktar bölümünü aç.
+3. JSON dosyasını seç veya JSON metnini alana yapıştır.
+4. Haftayı içe aktar düğmesine bas.
+5. Önceki hafta otomatik arşivlenir.
+
+JSON biçimi şu üst düzey alanları içermelidir:
+- `title`: haftanın adı
+- `range`: tarih aralığı
+- `days`: günler dizisi. Her gün `name`, `date`, `meals` içerir.
+- Her öğün: `time`, `title`, `emoji`, `dishes`, `timeline`
+- Her tarif: `name`, `duration`, `ingredients`, `steps`, isteğe bağlı `tips`
+- `shopping`: `category` ve `items` alanlarından oluşan dizi
+
+## Önemli notlar
+- İlk örnek menü 21–27 Aralık 2026 haftasıdır.
+- Uygulama menüleri ve alışveriş işaretlerini cihazın tarayıcı depolamasında tutar. Tarayıcı verilerini silmeden önce **Mevcut haftayı dışa aktar** ile yedek al.
+- Bu sürüm internetten otomatik olarak ChatGPT'ye bağlanmaz. Yeni haftalar ChatGPT'de hazırlanıp JSON olarak içe aktarılır.
+- PWA dosyaları HTTPS üzerinde kurulduktan sonra daha önce açılmış sayfalar önbellekten çevrimdışı görüntülenebilir.
