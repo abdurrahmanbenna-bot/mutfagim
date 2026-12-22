@@ -1,118 +1,171 @@
-/* Mutfağım yemek fotoğrafları — mevcut tasarımı değiştirmeden fotoğraf ekler. */
 (() => {
   "use strict";
 
-  const PHOTO_BANK = {
-    fish: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1000&q=82",
-    salmon: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1000&q=82",
-    chicken: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=82",
-    meat: "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1000&q=82",
-    pasta: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=82",
-    noodle: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1000&q=82",
-    soup: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=82",
-    salad: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=82",
-    breakfast: "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=82",
-    pastry: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=82",
-    potato: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=1000&q=82",
-    vegetables: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=82",
-    stew: "https://images.unsplash.com/photo-1476124369491-e7Addf5db371?auto=format&fit=crop&w=1000&q=82",
-    generic: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=82"
-  };
+  const PHOTO_BANK = [
+    {
+      keys: ["somon", "balik", "fish"],
+      image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["tavuk", "baget", "chicken"],
+      image: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["kofte", "izmir kofte", "meatball"],
+      image: "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["patates", "potato"],
+      image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["pilav", "pirinc", "bulgur", "rice"],
+      image: "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["salata", "roka", "coban"],
+      image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["corba", "soup"],
+      image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["makarna", "eriste", "noodle"],
+      image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["kabak", "dolma", "sebze", "kereviz"],
+      image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["menemen", "yumurta", "kahvalti", "gozleme"],
+      image: "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["peynir", "yogurt", "cacik"],
+      image: "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=1000&q=82"
+    },
+    {
+      keys: ["tatli", "revani", "kek"],
+      image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=82"
+    }
+  ];
 
-  const normalize = (s) => (s || "")
-    .toLocaleLowerCase("tr-TR")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/ı/g, "i");
-
-  function photoFor(text) {
-    const t = normalize(text);
-    if (/somon|levrek|balik/.test(t)) return PHOTO_BANK.fish;
-    if (/tavuk|baget/.test(t)) return PHOTO_BANK.chicken;
-    if (/noodle/.test(t)) return PHOTO_BANK.noodle;
-    if (/eriste|makarna/.test(t)) return PHOTO_BANK.pasta;
-    if (/corba|tarhana/.test(t)) return PHOTO_BANK.soup;
-    if (/salata|roka|lahana|cacik|yogurt/.test(t)) return PHOTO_BANK.salad;
-    if (/kahvalti|menemen|omlet|gozleme|yumurta|peynir/.test(t)) return PHOTO_BANK.breakfast;
-    if (/borek|pogaca|ekmek|hamur/.test(t)) return PHOTO_BANK.pastry;
-    if (/patates|kumpir/.test(t)) return PHOTO_BANK.potato;
-    if (/kereviz|kabak|ispanak|sebze|pancar|havuc/.test(t)) return PHOTO_BANK.vegetables;
-    if (/kofte|kiyma|etli|et /.test(t)) return PHOTO_BANK.meat;
-    if (/mercimek|nohut|fasulye|guvec|sulu/.test(t)) return PHOTO_BANK.stew;
-    return PHOTO_BANK.generic;
+  function normalize(value) {
+    return String(value || "")
+      .toLocaleLowerCase("tr-TR")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/ı/g, "i")
+      .replace(/[^a-z0-9 ]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
   }
 
-  function addImage(container, url, className, alt) {
-    if (!container || container.dataset.photoReady === "1") return;
-    container.dataset.photoReady = "1";
-    const img = document.createElement("img");
-    img.className = className;
-    img.src = url;
-    img.alt = alt || "Yemek fotoğrafı";
-    img.loading = "lazy";
-    img.decoding = "async";
-    img.onerror = () => {
-      img.remove();
-      container.classList.add("photo-fallback");
+  function photoFor(value) {
+    const text = normalize(value);
+
+    for (const item of PHOTO_BANK) {
+      if (item.keys.some(key => text.includes(normalize(key)))) {
+        return item.image;
+      }
+    }
+
+    return "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=82";
+  }
+
+  function addImage(container, title) {
+    if (!container || container.dataset.photoAdded === "yes") return;
+
+    const image = document.createElement("img");
+    image.src = photoFor(title);
+    image.alt = title || "Yemek fotoğrafı";
+    image.loading = "lazy";
+    image.referrerPolicy = "no-referrer";
+
+    image.style.cssText = `
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+      border-radius:inherit;
+    `;
+
+    image.onerror = () => {
+      image.style.display = "none";
     };
-    container.appendChild(img);
+
+    container.style.position = "relative";
+    container.style.overflow = "hidden";
+    container.appendChild(image);
+    container.dataset.photoAdded = "yes";
   }
 
-  const style = document.createElement("style");
-  style.textContent = `
-    .foodthumb, .mealart { position:relative; overflow:hidden; }
-    .foodthumb { display:block !important; }
-    .foodthumb .mutfagim-photo { width:100%; height:100%; object-fit:cover; display:block; border-radius:inherit; }
-    .mealart { display:block !important; }
-    .mealart .mutfagim-photo { width:100%; height:100%; object-fit:cover; display:block; }
-    .dish-photo-wrap { width:100%; height:132px; overflow:hidden; background:#e4eee2; }
-    .dish-photo-wrap img { width:100%; height:100%; object-fit:cover; display:block; }
-    .photo-fallback { background:linear-gradient(135deg,#d9e6d4,#f0d9b9) !important; }
-    @media(min-width:650px){ .dish-photo-wrap{height:170px;} }
-  `;
-  document.head.appendChild(style);
+  function findTitle(element) {
+    const text = element.innerText || element.textContent || "";
+    return text.trim().slice(0, 300);
+  }
 
-  function decorate(root = document) {
-    root.querySelectorAll(".foodthumb").forEach(el => {
-      const title = el.parentElement?.innerText || el.innerText || "";
-      addImage(el, photoFor(title), "mutfagim-photo", title);
+  function decorate() {
+    // Ana yemek fotoğraf alanları
+    document.querySelectorAll(
+      "#todayCard .foodthumb, .foodthumb, .mealhero .mealart, .mealart"
+    ).forEach(element => {
+      addImage(element, findTitle(element.parentElement || element));
     });
 
-    root.querySelectorAll(".mealhero").forEach(hero => {
-      const art = hero.querySelector(".mealart");
-      const title = hero.querySelector(".mealbody h2")?.textContent || hero.innerText;
-      if (art) addImage(art, photoFor(title), "mutfagim-photo", title);
-    });
+    // Yemek kartları
+    document.querySelectorAll(".dish").forEach(card => {
+      if (card.dataset.photoCard === "yes") return;
 
-    root.querySelectorAll(".dish").forEach(dish => {
-      if (dish.dataset.photoReady === "1") return;
-      const title = dish.querySelector(".dishhead b")?.textContent || dish.innerText || "";
-      const head = dish.querySelector(".dishhead");
-      if (!head) return;
-      dish.dataset.photoReady = "1";
-      const wrap = document.createElement("div");
-      wrap.className = "dish-photo-wrap";
-      const img = document.createElement("img");
-      img.src = photoFor(title);
-      img.alt = title;
-      img.loading = "lazy";
-      img.decoding = "async";
-      img.onerror = () => { wrap.remove(); };
-      wrap.appendChild(img);
-      dish.insertBefore(wrap, head);
+      const title = findTitle(card);
+      if (!title) return;
+
+      const image = document.createElement("img");
+      image.src = photoFor(title);
+      image.alt = title;
+      image.loading = "lazy";
+      image.referrerPolicy = "no-referrer";
+
+      image.style.cssText = `
+        width:100%;
+        height:150px;
+        object-fit:cover;
+        display:block;
+        border-radius:12px;
+        margin-bottom:10px;
+      `;
+
+      image.onerror = () => {
+        image.style.display = "none";
+      };
+
+      card.insertBefore(image, card.firstChild);
+      card.dataset.photoCard = "yes";
     });
   }
 
   function start() {
     decorate();
-    const targets = [document.getElementById("todayCard"), document.getElementById("dayContent")].filter(Boolean);
-    const observer = new MutationObserver(() => decorate());
-    targets.forEach(target => observer.observe(target, { childList: true, subtree: true }));
-    document.addEventListener("click", () => setTimeout(() => decorate(), 0));
+
+    const observer = new MutationObserver(() => {
+      decorate();
+    });
+
+    observer.observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+
+    // Uygulama açıldıktan sonra tekrar kontrol et
+    setTimeout(decorate, 500);
+    setTimeout(decorate, 1500);
+    setTimeout(decorate, 3000);
   }
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", start, { once: true });
+    document.addEventListener("DOMContentLoaded", start);
   } else {
     start();
   }
