@@ -1,0 +1,789 @@
+{
+  "id": "2026-12-21",
+  "title": "21–27 Aralık 2026",
+  "range": "21–27 Aralık",
+  "days": [
+    {
+      "name": "Pazartesi",
+      "date": "21",
+      "meals": [
+        {
+          "time": "Akşam",
+          "title": "Fırında köfteli patates menüsü",
+          "emoji": "🍽️",
+          "dishes": [
+            {
+              "name": "Fırında köfteli patates",
+              "duration": "50 dk",
+              "ingredients": [
+                "600 g kıyma",
+                "1 küçük soğan rendesi",
+                "1 yumurta",
+                "4 yemek kaşığı galeta unu",
+                "1 tatlı kaşığı kimyon",
+                "1 tatlı kaşığı tatlı toz biber",
+                "5 patates",
+                "2 domates",
+                "2 yeşil biber",
+                "2 yemek kaşığı zeytinyağı",
+                "Tuz, karabiber"
+              ],
+              "steps": [
+                "Fırını 200°C’ye ısıt. Kıyma, soğan, yumurta, galeta unu ve baharatları yoğur.",
+                "Ceviz büyüklüğünde köfteler yap. Patatesleri elma dilim doğra.",
+                "Köfte ve patatesleri tepsiye diz; domates ve biberleri ekleyip yağ gezdir.",
+                "35–40 dakika pişir; köftelerin tamamen piştiğini kontrol et."
+              ],
+              "tips": "Köfteleri eşit büyüklükte yap."
+            },
+            {
+              "name": "Şehriyeli pirinç pilavı",
+              "duration": "25 dk",
+              "ingredients": [
+                "2 su bardağı pirinç",
+                "3 yemek kaşığı arpa şehriye",
+                "3 yemek kaşığı tereyağı",
+                "3 su bardağı sıcak su",
+                "Tuz"
+              ],
+              "steps": [
+                "Pirinci yıka, 15 dakika ılık suda beklet ve süz.",
+                "Tereyağında şehriyeyi kavur; pirinci ekleyip 2–3 dakika kavur.",
+                "Sıcak su ve tuzu ekle. Kısık ateşte suyunu çekene kadar pişir.",
+                "10 dakika dinlendirip servis et."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Cacık",
+              "duration": "10 dk",
+              "ingredients": [
+                "500 g yoğurt",
+                "2 salatalık",
+                "1 diş sarımsak",
+                "Yarım su bardağı soğuk su",
+                "Nane, az tuz"
+              ],
+              "steps": [
+                "Salatalığı rendele veya küçük doğra.",
+                "Yoğurdu suyla aç; salatalık, ezilmiş sarımsak ve naneyi ekle.",
+                "Karıştırıp soğuk servis et."
+              ],
+              "tips": "Çocuk porsiyonunda sarımsağı azalt."
+            },
+            {
+              "name": "Mevsim salatası",
+              "duration": "10 dk",
+              "ingredients": [
+                "1 küçük marul",
+                "2 domates",
+                "1 salatalık",
+                "Yarım limon",
+                "2 yemek kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Sebzeleri yıkayıp doğra.",
+                "Limon ve zeytinyağıyla servis öncesi karıştır."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "17:40 Fırını ısıt, köfteyi hazırla.",
+            "17:55 Tepsiyi fırına ver.",
+            "18:05 Pilavı pişir, cacığı hazırla.",
+            "18:25 Salatayı hazırla.",
+            "18:40 Kontrol edip servis et."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Salı",
+      "date": "22",
+      "meals": [
+        {
+          "time": "Akşam",
+          "title": "Tavuklu sebzeli noodle menüsü",
+          "emoji": "🍜",
+          "dishes": [
+            {
+              "name": "Tavuklu sebzeli noodle",
+              "duration": "30 dk",
+              "ingredients": [
+                "500 g tavuk göğsü",
+                "400 g noodle",
+                "1 kırmızı kapya biber",
+                "1 sarı biber",
+                "2 havuç",
+                "1 küçük kabak",
+                "3 yemek kaşığı sıvı yağ",
+                "3 yemek kaşığı düşük tuzlu soya sosu",
+                "1 diş sarımsak",
+                "1 tatlı kaşığı susam"
+              ],
+              "steps": [
+                "Tavuğu ince şerit, sebzeleri jülyen doğra.",
+                "Yağda tavuğu tamamen pişir. Sebzeleri ekleyip diri kalacak şekilde sotele.",
+                "Noodle’ı paketine göre haşlayıp süz.",
+                "Noodle, soya sosu ve ezilmiş sarımsağı tavaya ekleyip 2 dakika karıştır. Susam serp."
+              ],
+              "tips": "Soya sosu tuzlu olabileceği için ekstra tuzu kontrollü ekle."
+            },
+            {
+              "name": "Susamlı lahana-havuç salatası",
+              "duration": "10 dk",
+              "ingredients": [
+                "300 g beyaz lahana",
+                "1 büyük havuç",
+                "1 yemek kaşığı susam",
+                "1 yemek kaşığı limon suyu",
+                "1 yemek kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Lahanayı ince doğra, havucu rendele.",
+                "Limon ve zeytinyağıyla harmanla.",
+                "Susamı kuru tavada kavurup üzerine serp."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Sade yoğurt",
+              "duration": "2 dk",
+              "ingredients": [
+                "400 g yoğurt"
+              ],
+              "steps": [
+                "Yoğurdu kaselere paylaştırıp servis et."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "17:45 Sebzeleri ve tavuğu hazırla.",
+            "17:55 Tavuğu pişirip sebzeleri sotele.",
+            "18:05 Noodle’ı haşla, salatayı hazırla.",
+            "18:20 Birleştirip servis et."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Çarşamba",
+      "date": "23",
+      "meals": [
+        {
+          "time": "Akşam",
+          "title": "Zeytinyağlı kereviz, fırın tavuk baget ve bulgur",
+          "emoji": "🍗",
+          "dishes": [
+            {
+              "name": "Portakallı zeytinyağlı kereviz",
+              "duration": "35 dk",
+              "ingredients": [
+                "2 orta boy kereviz (yaklaşık 700 g temizlenmiş)",
+                "1 havuç",
+                "1 küçük patates",
+                "1 küçük kuru soğan",
+                "1 portakalın suyu",
+                "½ limonun suyu",
+                "4 yemek kaşığı zeytinyağı",
+                "1 su bardağı sıcak su",
+                "1 tatlı kaşığı toz şeker (isteğe bağlı)",
+                "Az tuz"
+              ],
+              "steps": [
+                "Kerevizleri soyup iri küp doğra; kararmaması için limonlu suya al. Havuç ve patatesi de küp doğra, soğanı ince doğra.",
+                "Tencereye zeytinyağını ve soğanı al. Orta-kısık ateşte 3–4 dakika yumuşat.",
+                "Havuç, patates ve süzülmüş kerevizi ekleyip 2 dakika nazikçe çevir.",
+                "Portakal suyu, limon suyu, sıcak su ve az tuzu ekle. İstersen şekeri ilave et.",
+                "Kapağı kapalı şekilde kısık ateşte 25–30 dakika, kereviz çatal kolay girene kadar pişir. Dağılmaması için fazla karıştırma.",
+                "Tenceresinde soğumaya bırak. Ilık veya soğuk servis et."
+              ],
+              "tips": "Portakal kerevize hafif tatlı ve ferah bir aroma verir. Çocuklar için kerevizi küçük ve yumuşak lokmalar halinde sun."
+            },
+            {
+              "name": "Fırında baharatlı tavuk baget",
+              "duration": "50 dk",
+              "ingredients": [
+                "8 tavuk baget (yaklaşık 1,2 kg)",
+                "2 yemek kaşığı yoğurt",
+                "2 yemek kaşığı zeytinyağı",
+                "1 tatlı kaşığı tatlı toz biber",
+                "1 çay kaşığı kekik",
+                "1 diş sarımsak",
+                "Az tuz"
+              ],
+              "steps": [
+                "Fırını 200°C’ye ısıt. Çiğ tavuğu yıkama.",
+                "Yoğurt, yağ, baharat ve ezilmiş sarımsağı karıştırıp bagetlere sür.",
+                "20 dakika buzdolabında beklet.",
+                "40–45 dakika pişir; iç sıcaklığının 74°C’ye ulaştığını doğrula."
+              ],
+              "tips": "Çiğ tavukla temas eden gereçleri ayrı tut."
+            },
+            {
+              "name": "Bulgur pilavı",
+              "duration": "25 dk",
+              "ingredients": [
+                "2 su bardağı pilavlık bulgur",
+                "1 küçük soğan",
+                "1 yemek kaşığı salça",
+                "2 yemek kaşığı zeytinyağı",
+                "3 su bardağı sıcak su"
+              ],
+              "steps": [
+                "Soğanı yağda yumuşat, salçayı ekle.",
+                "Bulguru katıp karıştır; sıcak suyu ekle.",
+                "Kısık ateşte suyunu çekene kadar pişir, 10 dakika dinlendir."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Portakallı havuç salatası",
+              "duration": "10 dk",
+              "ingredients": [
+                "3 havuç",
+                "1 portakal",
+                "1 yemek kaşığı zeytinyağı",
+                "1 tatlı kaşığı limon suyu"
+              ],
+              "steps": [
+                "Havuçları rendele.",
+                "Portakal suyu, zeytinyağı ve limonla harmanla."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "17:30 Pırasa ve tavuk hazırlığı.",
+            "17:40 Pırasayı ocağa, tavuğu fırına koy.",
+            "17:55 Bulguru pişir.",
+            "18:15 Havuç salatasını hazırla.",
+            "18:40 Kontrol edip servis et."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perşembe",
+      "date": "24",
+      "meals": [
+        {
+          "time": "Akşam",
+          "title": "Kıymalı kabak sandal menüsü",
+          "emoji": "🥒",
+          "dishes": [
+            {
+              "name": "Kıymalı kabak sandal",
+              "duration": "40 dk",
+              "ingredients": [
+                "5 orta boy kabak",
+                "350 g kıyma",
+                "1 küçük soğan",
+                "1 domates",
+                "1 yemek kaşığı salça",
+                "2 yemek kaşığı zeytinyağı",
+                "Yarım su bardağı sıcak su",
+                "80 g rendelenmiş kaşar",
+                "Az tuz, karabiber, tatlı toz biber"
+              ],
+              "steps": [
+                "Fırını 190°C’ye ısıt. Kabakları boyuna ikiye bölüp içlerini hafifçe çıkar.",
+                "Soğanı yağda yumuşat; kıymayı ekleyip pişir. Domates, salça ve baharatları kat.",
+                "Kabakları fırın kabına dizip kıymalı harçla doldur; sıcak suyu kaba ekle.",
+                "25 dakika pişir, kaşarı serp ve 8–10 dakika daha fırınla."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Domatesli arpa şehriye",
+              "duration": "20 dk",
+              "ingredients": [
+                "1,5 su bardağı arpa şehriye",
+                "2 domates rendesi",
+                "1 yemek kaşığı tereyağı",
+                "1 yemek kaşığı zeytinyağı",
+                "2,5 su bardağı sıcak su"
+              ],
+              "steps": [
+                "Yağları ısıtıp şehriyeyi hafif kavur.",
+                "Domates rendesini ekleyip 2 dakika pişir.",
+                "Sıcak suyu ekleyip kısık ateşte suyunu çekene kadar pişir."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Sarımsaklı yoğurt",
+              "duration": "5 dk",
+              "ingredients": [
+                "400 g yoğurt",
+                "1 küçük diş sarımsak"
+              ],
+              "steps": [
+                "Sarımsağı ezip yoğurtla karıştır."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "17:40 Kabakları ve kıymalı harcı hazırla.",
+            "17:55 Kabakları fırına ver.",
+            "18:05 Şehriyeyi pişir.",
+            "18:20 Yoğurdu hazırla.",
+            "18:35 Servis et."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cuma",
+      "date": "25",
+      "meals": [
+        {
+          "time": "Akşam",
+          "title": "Yeşil mercimekli erişte menüsü",
+          "emoji": "🍲",
+          "dishes": [
+            {
+              "name": "Yeşil mercimekli erişte",
+              "duration": "35 dk",
+              "ingredients": [
+                "1,5 su bardağı yeşil mercimek",
+                "300 g erişte",
+                "1 küçük soğan",
+                "1 yemek kaşığı salça",
+                "2 yemek kaşığı zeytinyağı",
+                "5 su bardağı sıcak su",
+                "Kimyon, az tuz"
+              ],
+              "steps": [
+                "Mercimeği yıkayıp yumuşayana kadar haşla.",
+                "Soğanı yağda kavur, salçayı ekle.",
+                "Mercimek ve sıcak suyu ekle; kaynayınca erişteyi ilave et.",
+                "Erişte yumuşayana kadar pişir; kimyon ve tuzla tatlandır."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Peynirli fırın patates",
+              "duration": "40 dk",
+              "ingredients": [
+                "5 orta boy patates",
+                "150 g beyaz peynir",
+                "2 yemek kaşığı zeytinyağı",
+                "1 çay kaşığı kekik"
+              ],
+              "steps": [
+                "Fırını 200°C’ye ısıt. Patatesleri ince dilimle.",
+                "Yağ ve kekikle harmanlayıp 25 dakika pişir.",
+                "Ufalanmış peyniri ekleyip 8–10 dakika daha fırınla."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Çoban salata",
+              "duration": "10 dk",
+              "ingredients": [
+                "3 domates",
+                "2 salatalık",
+                "1 küçük soğan",
+                "Yarım demet maydanoz",
+                "Yarım limon",
+                "2 yemek kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Sebzeleri doğra, maydanozu kıy.",
+                "Limon ve zeytinyağıyla servis öncesi karıştır."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "17:30 Mercimeği haşla, patatesleri hazırla.",
+            "17:45 Patatesleri fırına ver.",
+            "18:00 Erişteyi pişir, salatayı doğra.",
+            "18:25 Servis et."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cumartesi",
+      "date": "26",
+      "meals": [
+        {
+          "time": "Kahvaltı",
+          "title": "Menemenli aile kahvaltısı",
+          "emoji": "🍳",
+          "dishes": [
+            {
+              "name": "Menemen",
+              "duration": "15 dk",
+              "ingredients": [
+                "5 yumurta",
+                "4 domates",
+                "2 yeşil biber",
+                "1 yemek kaşığı tereyağı",
+                "1 yemek kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Biberleri yağda yumuşat.",
+                "Doğranmış domatesleri ekleyip suyunu biraz çektir.",
+                "Yumurtaları kırıp tamamen pişir."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Haşlanmış yumurta",
+              "duration": "12 dk",
+              "ingredients": [
+                "5 yumurta"
+              ],
+              "steps": [
+                "Yumurtaları suya koyup kaynadıktan sonra 8–9 dakika haşla.",
+                "Soğuk sudan geçirip soy."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Peynir, zeytin ve söğüş tabağı",
+              "duration": "10 dk",
+              "ingredients": [
+                "250 g beyaz peynir",
+                "100 g zeytin",
+                "2 salatalık",
+                "3 domates",
+                "1 küçük demet maydanoz",
+                "500 g ekmek"
+              ],
+              "steps": [
+                "Peynir ve sebzeleri dilimle.",
+                "Zeytin ve maydanozla tabağı tamamla; ekmekle sun."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "08:30 Sebzeleri ve tabağı hazırla.",
+            "08:40 Yumurtaları haşla.",
+            "08:45 Menemeni pişir.",
+            "09:00 Servis et."
+          ]
+        },
+        {
+          "time": "Akşam",
+          "title": "Fırında somon menüsü",
+          "emoji": "🐟",
+          "dishes": [
+            {
+              "name": "Fırında somon",
+              "duration": "25 dk",
+              "ingredients": [
+                "800 g somon fileto",
+                "1 limon",
+                "2 yemek kaşığı zeytinyağı",
+                "1 diş sarımsak",
+                "Kekik, az tuz ve karabiber"
+              ],
+              "steps": [
+                "Fırını 190°C’ye ısıt; somonu fırın kabına yerleştir.",
+                "Limon, yağ, ezilmiş sarımsak ve baharatı karıştırıp balığa sür.",
+                "15–20 dakika pişir; merkez sıcaklığının 63°C’ye ulaştığını kontrol et."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Dereotlu patates",
+              "duration": "40 dk",
+              "ingredients": [
+                "800 g patates",
+                "2 yemek kaşığı zeytinyağı",
+                "Yarım demet dereotu"
+              ],
+              "steps": [
+                "Patatesleri küp doğrayıp yağla harmanla.",
+                "200°C fırında 30–35 dakika pişir.",
+                "Kıyılmış dereotunu ekle."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Roka salatası",
+              "duration": "10 dk",
+              "ingredients": [
+                "1 demet roka",
+                "1 domates",
+                "Yarım limon",
+                "1 yemek kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Roka ve domatesi doğra; limon ve yağla harmanla."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Yoğurtlu köz biber",
+              "duration": "20 dk",
+              "ingredients": [
+                "3 kapya biber",
+                "250 g yoğurt",
+                "1 küçük diş sarımsak",
+                "1 tatlı kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Biberleri közleyip kabuk ve çekirdeklerini temizle; şerit doğra.",
+                "Sarımsağı yoğurda karıştırıp biberlerle birleştir.",
+                "Üzerine zeytinyağı gezdir."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "17:40 Patatesleri fırına ver.",
+            "17:55 Biberleri közle, yoğurdu hazırla.",
+            "18:05 Somonu fırına koy.",
+            "18:15 Salatayı hazırla.",
+            "18:30 Kontrol edip servis et."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pazar",
+      "date": "27",
+      "meals": [
+        {
+          "time": "Kahvaltı",
+          "title": "Kaşarlı gözleme kahvaltısı",
+          "emoji": "🫓",
+          "dishes": [
+            {
+              "name": "Kaşarlı gözleme",
+              "duration": "25 dk",
+              "ingredients": [
+                "5 büyük yufka (yaklaşık 750 g)",
+                "300 g kaşar peyniri",
+                "2 yemek kaşığı tereyağı"
+              ],
+              "steps": [
+                "Kaşarı rendele. Yufkaları porsiyonluk katla.",
+                "İçlerine kaşar koyup kapat.",
+                "Yapışmaz tavada iki yüzünü pişir; sıcakken tereyağı sür."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Tahin, pekmez, bal ve ceviz",
+              "duration": "5 dk",
+              "ingredients": [
+                "5 yemek kaşığı tahin",
+                "5 yemek kaşığı pekmez",
+                "5 yemek kaşığı bal",
+                "100 g ceviz içi"
+              ],
+              "steps": [
+                "Tahin, pekmez ve balı ayrı kaselerde sun.",
+                "Cevizi küçük çocuklara bütün vermeyip ince çekilmiş sun."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Meyve ve süt",
+              "duration": "5 dk",
+              "ingredients": [
+                "750 g mevsim meyvesi",
+                "1 litre süt"
+              ],
+              "steps": [
+                "Meyveleri yıkayıp yaşa uygun küçük parçalara ayır.",
+                "Sütle servis et."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "08:30 Meyveleri ve kahvaltılıkları hazırla.",
+            "08:40 Kaşarı rendele.",
+            "08:50 Gözlemeleri pişir.",
+            "09:00 Kahvaltıyı servis et."
+          ]
+        },
+        {
+          "time": "Akşam",
+          "title": "Fırında İzmir köfte menüsü",
+          "emoji": "🍅",
+          "dishes": [
+            {
+              "name": "Fırında İzmir köfte",
+              "duration": "55 dk",
+              "ingredients": [
+                "600 g kıyma",
+                "1 küçük soğan",
+                "1 yumurta",
+                "3 yemek kaşığı galeta unu",
+                "1 tatlı kaşığı kimyon",
+                "1 tatlı kaşığı tatlı toz biber",
+                "5 patates",
+                "2 domates",
+                "2 yeşil biber",
+                "1 yemek kaşığı salça",
+                "2 yemek kaşığı zeytinyağı",
+                "2 su bardağı sıcak su"
+              ],
+              "steps": [
+                "Fırını 200°C’ye ısıt. Kıyma, soğan, yumurta, galeta unu ve baharatları yoğurup uzun köfteler yap.",
+                "Patatesleri elma dilim doğra; köfte ve patatesleri tepsiye diz.",
+                "Salçayı sıcak suda açıp yağla karıştır ve tepsiye dök. Domates ve biberleri ekle.",
+                "40–45 dakika, patatesler yumuşayıp köfteler tamamen pişene kadar fırınla."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Şehriyeli bulgur pilavı",
+              "duration": "25 dk",
+              "ingredients": [
+                "2 su bardağı bulgur",
+                "3 yemek kaşığı arpa şehriye",
+                "1 küçük soğan",
+                "2 yemek kaşığı tereyağı",
+                "1 yemek kaşığı zeytinyağı",
+                "3,5 su bardağı sıcak su"
+              ],
+              "steps": [
+                "Şehriyeyi tereyağında kavur.",
+                "Soğan ve bulguru ekleyip karıştır.",
+                "Sıcak suyu ilave edip kısık ateşte pişir; 10 dakika dinlendir."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Yoğurtlu pancar",
+              "duration": "15 dk",
+              "ingredients": [
+                "3 orta boy pancar",
+                "300 g yoğurt",
+                "1 küçük diş sarımsak",
+                "1 yemek kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Pancarları haşlayıp soğut, soy ve rendele.",
+                "Sarımsaklı yoğurtla karıştırıp zeytinyağı ekle."
+              ],
+              "tips": ""
+            },
+            {
+              "name": "Yeşil salata",
+              "duration": "10 dk",
+              "ingredients": [
+                "1 küçük marul",
+                "1 salatalık",
+                "Yarım demet maydanoz",
+                "Yarım limon",
+                "1 yemek kaşığı zeytinyağı"
+              ],
+              "steps": [
+                "Sebzeleri yıkayıp doğra.",
+                "Limon ve zeytinyağıyla servis öncesi karıştır."
+              ],
+              "tips": ""
+            }
+          ],
+          "timeline": [
+            "17:30 Köfte harcını hazırla, fırını ısıt.",
+            "17:40 Köfte ve patatesleri fırına ver.",
+            "17:50 Bulgur pilavını pişir.",
+            "18:00 Pancar yoğurdunu ve salatayı hazırla.",
+            "18:35 Kontrol edip servis et."
+          ]
+        }
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "category": "Et, tavuk ve balık",
+      "items": [
+        "1,55 kg dana kıyma",
+        "500 g tavuk göğsü",
+        "1,2 kg tavuk baget",
+        "800 g somon fileto"
+      ]
+    },
+    {
+      "category": "Süt ürünleri ve yumurta",
+      "items": [
+        "Yaklaşık 1,5 kg yoğurt",
+        "300 g kaşar peyniri",
+        "400 g beyaz peynir",
+        "1 litre süt",
+        "12 yumurta",
+        "250 g tereyağı"
+      ]
+    },
+    {
+      "category": "Sebze ve meyve",
+      "items": [
+        "3,8–4 kg patates",
+        "2 orta boy kereviz",
+        "5 kabak",
+        "300 g beyaz lahana",
+        "1 demet roka",
+        "2 küçük marul",
+        "1 demet maydanoz",
+        "Yarım demet dereotu",
+        "3 pancar",
+        "7–8 havuç",
+        "2 kapya biber",
+        "8–10 yeşil biber",
+        "18–20 domates",
+        "8 salatalık",
+        "6–7 kuru soğan",
+        "1 baş sarımsak",
+        "5 limon",
+        "1 portakal",
+        "750 g mevsim meyvesi"
+      ]
+    },
+    {
+      "category": "Bakliyat, tahıl ve unlu ürünler",
+      "items": [
+        "2,5 su bardağı pirinç",
+        "4 su bardağı pilavlık bulgur",
+        "1,5 su bardağı yeşil mercimek",
+        "400 g noodle",
+        "300 g erişte",
+        "Yaklaşık 1,75 su bardağı arpa şehriye",
+        "5 büyük yufka (750 g)",
+        "500 g ekmek",
+        "Galeta unu"
+      ]
+    },
+    {
+      "category": "Kahvaltılıklar ve diğer",
+      "items": [
+        "100 g zeytin",
+        "100 g ceviz içi",
+        "Tahin",
+        "Pekmez",
+        "Bal",
+        "Susam",
+        "Düşük tuzlu soya sosu",
+        "Domates salçası"
+      ]
+    },
+    {
+      "category": "Yağ ve baharatlar",
+      "items": [
+        "Zeytinyağı",
+        "Sıvı yağ",
+        "Kimyon",
+        "Tatlı toz biber",
+        "Kekik",
+        "Kuru nane",
+        "Karabiber",
+        "Tuz"
+      ]
+    }
+  ]
+}

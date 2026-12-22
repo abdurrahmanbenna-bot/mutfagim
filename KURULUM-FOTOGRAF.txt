@@ -1,0 +1,31 @@
+MUTFAĞIM FOTOĞRAF GÜNCELLEMESİ
+
+1) GitHub deponu aç:
+https://github.com/abdurrahmanbenna-bot/mutfagim
+
+2) Add file > Upload files yoluyla photos.js dosyasını yükle ve Commit changes yap.
+
+3) index.html dosyasını açıp kalem (Edit) simgesine bas.
+   En alttaki şu satırı bul:
+   <script src="app.js"></script>
+
+   Hemen ALTINA şu satırı ekle:
+   <script src="photos.js?v=2"></script>
+
+   Commit changes yap.
+
+4) sw.js dosyasını açıp Edit'e bas.
+   İlk satırdaki:
+   const CACHE='mutfagim-v1';
+   ifadesini:
+   const CACHE='mutfagim-v2';
+   olarak değiştir.
+
+   FILES dizisinin içine './photos.js' ekle. Örnek:
+   const FILES=['./','./index.html','./app.js','./photos.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
+
+   Commit changes yap.
+
+5) Siteyi telefonda Chrome ile aç. Sayfayı yenile. Eski görünüm kalırsa Chrome > Ayarlar > Site ayarları > Tüm siteler > mutfagim.github.io > Verileri temizle yoluyla yalnızca site önbelleğini/verisini temizle; bunu yapmadan önce uygulamadaki haftalık menünün JSON yedeğini al.
+
+Not: Fotoğraflar internetten (Unsplash) yüklenir; ilk görüntülemede internet bağlantısı gerekir. Menü, alışveriş ve mevcut tasarımın düzeni değiştirilmez.
